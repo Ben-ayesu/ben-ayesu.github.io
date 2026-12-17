@@ -25,9 +25,10 @@ function Contact() {
           <FaEnvelope />
         </a>
         <a
-          href="https://www.linkedin.com/in/benjamin-ayesu-attah/"
+          href="https://www.linkedin.com/in/benayesuattah"
           target="_blank"
           rel="noopener noreferrer"
+          aria-label="LinkedIn"
           className="text-4xl text-gray-700 hover:text-black dark:hover:text-white transition duration-300"
         >
           <FaLinkedin />

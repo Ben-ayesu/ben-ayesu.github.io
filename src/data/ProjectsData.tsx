@@ -17,7 +17,7 @@ const projects = [
       "https://play.google.com/store/apps/details?id=com.benayesu.trackit",
     appStore: "https://apps.apple.com/ca/app/trackit-fitness/id6743180546",
     github: "https://github.com/Ben-ayesu/trackit",
-    video: "/videos/trackittf.mp4",
+    video: "/videos/trackit.mp4",
   },
   {
     title: "Sales Tax Calculator",
